@@ -325,7 +325,7 @@ function show(id,anchor){
     p.b.forEach(function(b){ var q=PAGES[b]; if(q) h+='<a href="#/'+b+'">'+(kinds[q.k]?'<b>'+kinds[q.k]+'</b>':'')+esc(q.t)+'</a>'; });
     h+='</div></div>';
   }
-  h+='<div class="footer">'+esc(SITE.title)+' · '+esc(SITE.version)+' · released '+esc(SITE.released||SITE.built)+'</div>';
+  h+='<div class="footer">'+esc(SITE.title)+' · '+esc(SITE.version)+' · released '+esc(SITE.released||SITE.built)+'<br>© 2026 George. Personal reading only; do not alter or redistribute.</div>';
   $("article").innerHTML=h;
   document.title=(id==="home"?SITE.title:p.t+" · "+SITE.title);
   var t='';
